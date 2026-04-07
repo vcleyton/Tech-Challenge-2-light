@@ -1,0 +1,14 @@
+# Extração de Dados Financeiros
+yfinance
+
+# Manipulação de Dados e Formatos
+pandas
+pyarrow
+fastparquet
+
+# Comunicação com AWS
+boto3
+awscli
+
+# Segurança e Configuração (Opcional, mas recomendado)
+python-dotenv
